@@ -1,0 +1,10 @@
+pandas
+numpy
+setuptools
+scikit-learn
+Flask
+joblib
+matplotlib
+seaborn
+mlflow
+kfp ## The kfp library (Kubeflow Pipelines SDK) is a Python-based software development kit used to build, manage, and deploy end-to-end machine learning (ML) workflows, or "pipelines," on Kubernetes.
